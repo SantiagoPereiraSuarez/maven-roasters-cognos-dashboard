@@ -18,15 +18,15 @@ Maven Roasters needed visibility into daily transaction patterns and product mix
 
 ## Dashboard Architecture
 
-### 1. Executive Overview
+### Executive Overview
 Consolidates high-level KPIs ($699K total revenue, 149K orders, 214K units sold, $4.69 AOV), monthly revenue growth, and store-by-store performance comparisons.
 ![Executive Overview](images/01_overview.png)
 
-### 2. Operations & Peak Hours
+### Operations & Peak Hours
 Maps transaction density across days of the week and operating hours using a sequential heatmap alongside daily revenue distribution to guide shift scheduling.
 ![Operations and Peak Hours](images/02_operations.png)
 
-### 3. Product Performance
+### Product Performance
 Combines a category revenue treemap, a top-10 product ranking, and dynamic unit-level KPI cards that recalculate automatically when filtered by store location or product category.
 ![Product Performance](images/03_products.png)
 
@@ -34,7 +34,3 @@ Combines a category revenue treemap, a top-10 product ranking, and dynamic unit-
 * **Morning Rush Concentration:** Transaction density peaks consistently between 8:00 AM and 10:00 AM on weekdays. Reallocating barista coverage to this two-hour window reduces queue times during peak demand.
 * **Low Basket Size Opportunity:** With an average of 1.44 units per order, most visits consist of a single beverage. Bundling top-selling drinks (Barista Espresso, Brewed Chai Tea) with high-turnover bakery items (~$3.55 avg unit price) provides a direct lever to lift the $4.69 AOV.
 * **High-Margin Cross-Selling:** Coffee beans generate the highest weighted unit price (~$21.02) despite lower unit volume, making checkout displays and weekend tastings effective ways to capture higher-margin retail sales.
-
-## Design & UX Decisions
-* **Visual Hierarchy:** Applied a warm, domain-aligned color palette (`#FAF7F2` background, `#4A2C2A` espresso primary, `#C68B59` caramel accent) and removed raw database field headers to keep the interface executive-ready.
-* **Non-Redundant Metrics:** Separated macro financial KPIs (Tab 1) from dynamic product-unit KPIs (Tab 3) so every view provides distinct analytical value.
