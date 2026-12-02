@@ -128,6 +128,8 @@ Whole-bean coffee products show a higher weighted average unit price (approximat
 
 SQL queries were used to independently validate key dashboard calculations and analytical results.
 
+I used SQLite for visualization. 
+
 The validation process covered:
 
 - Revenue and transaction aggregations.
