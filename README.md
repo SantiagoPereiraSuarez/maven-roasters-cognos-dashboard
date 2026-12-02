@@ -17,8 +17,8 @@ Maven Roasters needed visibility into daily transaction patterns and product mix
   * **Active SKUs:** `count_distinct(product_detail)` — Measures catalog breadth at the variant/size level (80 active items).
 
 ## Repository Structure
-* `data/`: Raw transactional dataset (`maven_roasters_sales.csv`) containing 149,116 order line items across 3 locations.
-* `sql/`: SQL validation queries (`kpi_validation_queries.sql`) used to audit dashboard aggregations, hourly traffic patterns, and category rankings before visualization.
+* `data/`: Raw transactional dataset (`coffee shop.csv`) containing 149,116 order line items across 3 locations.
+* `sql/`: SQL validation queries (`Analysis.sql`) used to audit dashboard aggregations, hourly traffic patterns, and category rankings before visualization.
 * `images/`: High-resolution exports of the three IBM Cognos Analytics dashboard views.
 ## Dashboard Architecture
 
