@@ -68,7 +68,7 @@ maven-roasters-cognos-dashboard/
 
 The dashboard is organized into three analytical views, each addressing a different aspect of business performance.
 
-### 1. Executive Overview
+### Executive Overview
 
 Provides a consolidated view of the company's financial performance through high-level KPIs, monthly revenue trends, and store-level comparisons.
 
@@ -81,7 +81,7 @@ Key indicators include:
 
 ![Executive Overview](images/01_overview.png)
 
-### 2. Operations & Peak Hours
+### Operations & Peak Hours
 
 Explores transaction density across weekdays and operating hours using a heatmap, alongside daily revenue distribution.
 
@@ -89,7 +89,7 @@ The objective is to identify recurring demand patterns, understand peak business
 
 ![Operations and Peak Hours](images/02_operations.png)
 
-### 3. Product Performance
+### Product Performance
 
 Evaluates product performance through a category revenue treemap, a top-10 product ranking, and dynamic KPI cards.
 
@@ -106,19 +106,19 @@ The dashboard supports interactive filtering by store location and product categ
 
 ## Key Findings & Business Recommendations
 
-### 1. Morning Demand Concentration
+### Morning Demand Concentration
 
 Transaction density is consistently higher between 8:00 AM and 10:00 AM on weekdays.
 
 **Business implication:** This recurring demand pattern could help management review staffing schedules and allocate resources more effectively during peak periods.
 
-### 2. Average Basket Size
+### Average Basket Size
 
 The average transaction contains 1.44 units, indicating an opportunity to investigate purchasing patterns and potential product combinations.
 
 **Business implication:** Bundling popular beverages with bakery products could be tested as a strategy to increase average order value.
 
-### 3. Product Revenue Opportunities
+### Product Revenue Opportunities
 
 Whole-bean coffee products show a higher weighted average unit price (approximately $21.02) compared with the overall weighted average unit price of $3.26.
 
@@ -137,8 +137,6 @@ The validation process covered:
 - Product category rankings.
 - Sales performance comparisons.
 
-The queries are available in [`sql/Analysis.sql`](sql/Analysis.sql).
-
 ## Limitations & Assumptions
 
 The analysis is based exclusively on the available transactional dataset. Several business questions would require additional information to reach stronger conclusions.
@@ -147,13 +145,3 @@ The analysis is based exclusively on the available transactional dataset. Severa
 - **Staffing Efficiency:** Employee schedules and staffing levels are not included, preventing direct measurement of staffing efficiency.
 - **Customer Experience:** Waiting times and customer satisfaction data are unavailable.
 - **Cross-Selling:** Product combinations and purchasing associations would require additional basket-level analysis.
-
-These limitations were considered when translating analytical findings into business recommendations.
-
-## Project Structure & Reproducibility
-
-The repository includes the source transactional dataset, SQL validation queries, and exported dashboard visualizations.
-
-The dashboard was developed in IBM Cognos Analytics, with SQL used as an independent validation tool.
-
-
