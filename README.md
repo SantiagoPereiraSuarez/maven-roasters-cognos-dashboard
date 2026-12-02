@@ -124,8 +124,6 @@ Whole-bean coffee products show a higher weighted average unit price (approximat
 
 **Business implication:** Retail coffee products could represent an opportunity for additional revenue through targeted promotions, product placement, and in-store recommendations.
 
-These findings identify potential business opportunities rather than proving causal relationships or profitability improvements.
-
 ## SQL Validation
 
 SQL queries were used to independently validate key dashboard calculations and analytical results.
